@@ -12,3 +12,7 @@ Express.js is a minimal and flexible we application framework for Node.js that p
 
 Postman is a tool for testing and developing APIs (Application Programming Interfaces).
 It allows developers to send HTTP requests (like: GET, POST, PUT, DELETE) to a server andd see the responses easily.
+
+## Stripe
+
+Stripe is a technology company and payment platform that enables business to accept, process, and manage online payments and financial operations securely and at scale.

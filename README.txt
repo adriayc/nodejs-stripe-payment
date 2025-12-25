@@ -40,3 +40,6 @@ STRIPE PAYMENT (Node.js, Express.js, MongoDB with Mongoose and Stripe)
         + Uninstall a dev dependency
             $ npm uninstall PACKAGE_NAME --save-dev
 
+* Stripe (URL: https://stripe.com/)
+    - Create account and Sign in.
+    - API Keys (Developers > API Keys)

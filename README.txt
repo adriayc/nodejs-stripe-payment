@@ -47,3 +47,5 @@ STRIPE PAYMENT (Node.js, Express.js, MongoDB with Mongoose and Stripe)
     - API Keys (Developers > API Keys)
     - Stripe Docs (Help > Developer Docs) (URL: https://docs.stripe.com/)
         + Accept only payments (Payments > Payment options | Accept online payments )
+    - Create payment intent (Font-end)
+        Card number: 4242 4242 4242 4242    MM: 08 / YY: 26     CVC: 232     ZIP: 09303

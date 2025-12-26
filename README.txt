@@ -33,6 +33,8 @@ STRIPE PAYMENT (Node.js, Express.js, MongoDB with Mongoose and Stripe)
             $ npm i express-async-errors // support for express@4.16.2
         + Mongoose
             $ npm install mongoose
+        + Stripe
+            $ npm install --save stripe
             
     - Uninstall dependencies
         + Uninstall a single dependency
@@ -43,3 +45,5 @@ STRIPE PAYMENT (Node.js, Express.js, MongoDB with Mongoose and Stripe)
 * Stripe (URL: https://stripe.com/)
     - Create account and Sign in.
     - API Keys (Developers > API Keys)
+    - Stripe Docs (Help > Developer Docs) (URL: https://docs.stripe.com/)
+        + Accept only payments (Payments > Payment options | Accept online payments )

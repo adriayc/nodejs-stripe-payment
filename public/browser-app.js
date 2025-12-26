@@ -5,8 +5,9 @@ const purchase = [
 const total_amount = 10998;
 const shipping_fee = 1099;
 
+// Stripe (Sandbox) - Publishable key
 var stripe = Stripe(
-  'pk_test_51I87djFp5pnuKUXgBVIHiR36vVAWyfuyb7ckrhgyDNA1kM0GWHas9ZGUAgwJSFNUxrbyE6NwlMNmls1iGSfzHDdE00DQB3y6AH'
+  'pk_test_51SiR9iCFheHV0UdfYcd67ng3SnCGnp1cml1mRJ6jwfdZN4WfZ9AIpb78Uat5LWFclnEHIWKrKmHXrT2dTg1DoT0a00JxwP9W3V'
 );
 
 // The items the customer wants to buy
